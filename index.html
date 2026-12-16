@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JB Apps</title>
+<meta name="description" content="Ten JB apps for physics, English and everyday work. Each runs in your browser and keeps your files on your device.">
+<meta name="theme-color" content="#1f2937">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/home.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('jb-home-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./">
+    <img src="icons/icon-192.png" alt="" width="30" height="30">
+    <span>JB Apps</span>
+  </a>
+  <button type="button" id="theme" class="tool" aria-label="Colour theme">Auto</button>
+</header>
+<main id="main" tabindex="-1">
+  <div class="hero">
+    <h1>Ten apps that work in your browser</h1>
+    <p>Each app runs on your phone or computer, keeps your files on your device and can be installed to work offline.</p>
+    <nav class="jump" aria-label="App groups"><a href="#physics">Physics</a><a href="#english">English</a><a href="#general">General</a></nav>
+  </div>
+  <section id="physics" aria-labelledby="physics-h">
+    <div class="sec-head">
+      <h2 id="physics-h">Physics</h2>
+      <p>Measure, analyse and model real-world data.</p>
+    </div>
+    <ul class="grid">
+      <li class="card" style="--app:#6b3a99">
+        <a href="https://jbsam8284.github.io/MeasureLab/">
+          <img src="icons/apps/measurelab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Measure</span>
+            <span class="desc">Work out the uncertainty of any measurement from its readings and formula, the way a calibration certificate states it.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#b5501c">
+        <a href="https://jbsam8284.github.io/FitLab/">
+          <img src="icons/apps/fitlab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Fit</span>
+            <span class="desc">Fit a curve to your readings and get each answer with its uncertainty and a plain-language conclusion.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#2a7a3b">
+        <a href="https://jbsam8284.github.io/EnergyLab/">
+          <img src="icons/apps/energylab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Energy</span>
+            <span class="desc">Turn appliances or an electricity bill into rupees and see what rooftop solar, a backup battery or an e-scooter would save.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section id="english" aria-labelledby="english-h">
+    <div class="sec-head">
+      <h2 id="english-h">English</h2>
+      <p>Study texts, writing style and spoken English.</p>
+    </div>
+    <ul class="grid">
+      <li class="card" style="--app:#9a2346">
+        <a href="https://jbsam8284.github.io/CorpusLab/">
+          <img src="icons/apps/corpuslab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Corpus</span>
+            <span class="desc">Study large sets of texts with word lists, concordances, collocations, keywords and readability, all in your browser.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#0a5fa8">
+        <a href="https://jbsam8284.github.io/SpeakEasy/">
+          <img src="icons/apps/speakeasy.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Speak</span>
+            <span class="desc">Practise speaking with a teleprompter, record yourself and get feedback on your pace, pauses and voice.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#6f4524">
+        <a href="https://jbsam8284.github.io/StyleLab/">
+          <img src="icons/apps/stylelab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Style</span>
+            <span class="desc">Compare writing styles to see which writer a text is closest to, check assignments and match texts to reading level.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section id="general" aria-labelledby="general-h">
+    <div class="sec-head">
+      <h2 id="general-h">General</h2>
+      <p>Everyday tools for decisions, risks, documents and PDFs.</p>
+    </div>
+    <ul class="grid">
+      <li class="card" style="--app:#0b6e75">
+        <a href="https://jbsam8284.github.io/DecisionLab/">
+          <img src="icons/apps/decisionlab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Decide</span>
+            <span class="desc">Compare your options against what matters to you and see which choice wins, why, and how sure you can be.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#3a47a0">
+        <a href="https://jbsam8284.github.io/RiskLab/">
+          <img src="icons/apps/risklab.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Risk</span>
+            <span class="desc">Keep a risk register, rate each risk by likelihood and impact, and see in ratings and rupees what is left after your plans.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#3b4b5c">
+        <a href="https://jbsam8284.github.io/DocForge/">
+          <img src="icons/apps/docforge.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB Docs</span>
+            <span class="desc">Make certificates, fee receipts, GST invoices and letters in bulk from a spreadsheet, one document per row.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+      <li class="card" style="--app:#7d5a00">
+        <a href="https://jbsam8284.github.io/JBPDF/">
+          <img src="icons/apps/pdfstudio.png" alt="" width="56" height="56" loading="lazy">
+          <span class="body">
+            <span class="name">JB PDF</span>
+            <span class="desc">Join, split, sort, watermark and number PDF pages, and turn phone photos into PDFs, without uploading anything.</span>
+          </span>
+          <span class="go" aria-hidden="true">&rsaquo;</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>JB Apps</p>
+</footer>
+<script>
+  (function () {
+    var btn = document.getElementById('theme');
+    var order = ['auto', 'light', 'dark'];
+    var label = { auto: 'Auto', light: 'Light', dark: 'Dark' };
+    function current() {
+      var t = document.documentElement.getAttribute('data-theme');
+      return t === 'light' || t === 'dark' ? t : 'auto';
+    }
+    function show() { btn.textContent = label[current()]; }
+    btn.addEventListener('click', function () {
+      var next = order[(order.indexOf(current()) + 1) % order.length];
+      if (next === 'auto') document.documentElement.removeAttribute('data-theme');
+      else document.documentElement.setAttribute('data-theme', next);
+      try { if (next === 'auto') localStorage.removeItem('jb-home-theme'); else localStorage.setItem('jb-home-theme', next); } catch (e) {}
+      show();
+    });
+    show();
+  })();
+</script>
+</body>
+</html>
