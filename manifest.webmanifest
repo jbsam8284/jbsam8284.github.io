@@ -1,7 +1,7 @@
 {
   "name": "JB Apps",
   "short_name": "JB Apps",
-  "description": "Ten JB apps for science and engineering, language and communication, and business and productivity.",
+  "description": "Twelve JB apps for science and engineering, language and communication, business and productivity, and tools and utilities.",
   "id": "./",
   "start_url": "./index.html",
   "scope": "./index.html",
